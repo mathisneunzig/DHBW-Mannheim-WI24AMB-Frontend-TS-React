@@ -1,0 +1,92 @@
+/* Global layout for the complete single-page app. */
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* Header block with title and short description. */
+.app-header {
+  margin-bottom: 1rem;
+}
+
+.app-header h1 {
+  margin-bottom: 0.25rem;
+}
+
+/* Horizontal navigation for home/subpages. */
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Main page area style shared by all pages. */
+.page-content {
+  border: 1px solid #d7d7d7;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 1rem;
+}
+
+/* Generic form styling for entity create forms. */
+.data-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.data-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.data-form button {
+  align-self: end;
+  height: 40px;
+}
+
+/* Utility row for reload actions. */
+.actions-row {
+  margin-bottom: 0.75rem;
+}
+
+/* Inline status/error message style. */
+.message {
+  background: #f1f5ff;
+  border: 1px solid #d6e0ff;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+/* List used for users/teachers/courses output cards. */
+.entity-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.entity-list li {
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.secondary {
+  color: #555;
+}
+
+/* Styling for legal imprint block. */
+.imprint-box {
+  border: 1px solid #e1e1e1;
+  border-radius: 10px;
+  padding: 1rem;
+  background: #fafafa;
+}
